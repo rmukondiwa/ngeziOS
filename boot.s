@@ -59,27 +59,6 @@ we put the computer into an infinite loop:
 1:	hlt
 	jmp 1b
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+/*
+Set the size of the _start symbol: current address (.) minus its start. ONly used by debuggers and other tools; it emits no code*/
+.size _start, . - _start
