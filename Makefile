@@ -1,6 +1,6 @@
 CC = i686-elf-gcc
 AS = i686-elf-as
-CFLAGS = -std=gnu99 -ffreestanding -02 -Wall -Wextra
+CFLAGS = -std=gnu99 -ffreestanding -O2 -Wall -Wextra
 
 myos.bin: boot.o kernel.o linker.ld
 	$(CC) -T linker.ld $a -ffreestanding -02 -nostdlib boot.o kernel.o -lgcc
