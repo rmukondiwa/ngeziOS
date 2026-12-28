@@ -2,7 +2,7 @@
 
 A 32-bit x86 operating system written from scratch in C and assembly. Named after Ngezi, my ancestral clan name.
 
-** Status:** in progress. The boot code is written, and the C kernel is next.
+**Status:** in progress. The boot code is written, and the C kernel is next.
 
 ## Roadmap
 - [x] Boot code: multiboot header, stack, and entry point
