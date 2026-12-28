@@ -6,7 +6,7 @@ A 32-bit x86 operating system written from scratch in C and assembly. Named afte
 
 ## Roadmap
 - [x] Boot code: multiboot header, stack, and entry point
-- [] C Kernel that prints to the screen
+- [x] C Kernel that prints to the screen
 - [] Interrupts, timer, and keyboad
 - [] Memory management and multitasking
 - [] User programs and a shell
