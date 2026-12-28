@@ -5,6 +5,13 @@
 .set MAGIC,	0x1BADB002	// 'magic number' lets bootloader find the header
 .set CHECKSUM, -(MAGIC + FLAGS)	// checksum of above, to prove we are multiboot
 
+/*
+Declare a multiboot header that marks the program as a kernel. */
+.section .multiboot
+.align 4
+.long MAGIC
+.long FLAGS
+.long CHECKSUM
 
 /*
 Kernel stack (16 KiB)
