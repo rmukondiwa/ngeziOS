@@ -4,6 +4,13 @@ A 32-bit x86 operating system written from scratch in C and assembly. Named afte
 
 **Status:** in progress. The boot code is written, and the C kernel is next.
 
+## Watch me build it
+ 
+[![OS From Scratch: My First Kernel](https://i.ytimg.com/vi/95qOef52z_0/hqdefault.jpg)](https://www.youtube.com/watch?v=95qOef52z_0)
+ 
+[Creating an Operating System | My First Kernel](https://www.youtube.com/watch?v=95qOef52z_0)
+
+
 ## Roadmap
 - [x] Boot code: multiboot header, stack, and entry point
 - [x] C Kernel that prints to the screen
